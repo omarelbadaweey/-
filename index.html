@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scrollbar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كورس اكاديمى ⭐</title>
+  <link rel="stylesheet" href="src/input.css">  
+  <link rel="stylesheet" href="src/output.css">  
+  <link rel="stylesheet" href="src/all.css">  
+  <link rel="icon" href="img/icon.jpeg">  
+</head>
+<body class="bg-gradient-to-br from-blue-100 via-gray-100 to-blue-300 min-h-screen">
+  <header class="bg-white/90 shadow-md py-4 px-4 md:px-8 flex justify-between items-center">
+    <h1 class="text-xl md:text-3xl font-bold text-blue-700">كورس أكاديمى</h1>
+    <nav>
+      <h2 id="account" class="text-xl md:text-3xl text-blue-700 capitalize font-bold hidden">  </h2>
+      <a href="login.html" id="login" class="mx-2 text-blue-600 hover:underline font-semibold">تسجيل الدخول</a>
+      <a href="reguster.html" id="reguster" class="mx-2 text-blue-600 hover:underline font-semibold">إنشاء حساب</a>
+    </nav>
+  </header>
+  <h2 class=" text-3xl sm:text-4xl font-bold text-center my-7 text-gray-800 relative before:content-[''] before:absolute before:w-[250px] before:top-15 before:left-[50%] before:translate-x-[-50%] before:h-[5px] before:bg-blue-400 after:content-[''] after:absolute after:w-[30px] after:h-[30px] after:rounded-[50%] after:border-3 after:border-blue-400 after:top-12 after:bg-white after:left-[50%] after:translate-x-[-50%]">الصفحه الرئيسيه</h2>
+  <!-- Main Sections -->
+  <main class="flex flex-col mx-auto md:flex-row items-center md:items-start justify-center py-12 px-4 gap-8">
+    <section class="bg-white/90 rounded-xl shadow-lg p-8 max-w-lg w-full mb-8 md:mb-0">
+      <h2 class="text-xl md:text-2xl font-bold text-blue-700 mb-4">كورسات البرمجة</h2>
+      <p class="text-gray-700 mb-4">
+        تعلم أساسيات البرمجة وتطوير المواقع والتطبيقات من خلال كورسات متخصصة في HTML, CSS, JavaScript، بالإضافة إلى لغات حديثة مثل Python وReact.
+      </p>
+      <ul class="list-disc pr-5 text-gray-600 mb-4">
+        <li>دروس فيديو تفاعلية</li>
+        <li>مشاريع تطبيقية عملية</li>
+        <li>دعم فني وإجابات على الأسئلة</li>
+      </ul>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+        <!-- Card 1 -->
+        <div class="transition-all duration-100  hover:scale-[1.07] bg-blue-50 rounded-lg shadow p-4 flex flex-col items-center">
+          <img src="img/Front-end.png" alt="Front-end" class="w-12 h-12 mb-2">
+          <h3 class="font-bold text-blue-700 mb-1">FRONT END</h3>
+          <p class="text-sm text-gray-600 text-center mb-2">أساسيات تصميم صفحات الويب.</p>
+          <button id="front" class="cursor-pointer text-blue-500 hover:underline text-sm font-semibold">عرض التفاصيل</button>
+        </div>
+        <!-- Card 2 -->
+        <div class="transition-all duration-100  hover:scale-[1.07] bg-blue-50 rounded-lg shadow p-4 flex flex-col items-center">
+          <img src="img/back.webp" alt="JS" class="w-12 h-12 mb-2">
+          <h3 class="font-bold text-blue-700 mb-1">BACK END</h3>
+          <p class="text-sm text-gray-600 text-center mb-2">برمجة وتامين المواقع  </p>
+          <button id="back" class="cursor-pointer text-blue-500 hover:underline text-sm font-semibold">عرض التفاصيل</button>
+        </div>
+        <!-- Card 3 -->
+        <div class="transition-all duration-100  hover:scale-[1.07] bg-blue-50 rounded-lg shadow p-4 flex flex-col items-center">
+          <img src="img/mobile app.jpg" alt="Python" class="w-12 h-12 mb-2">
+          <h3 class="font-bold text-blue-700 mb-1">MOBILE APP</h3>
+          <p class="text-sm text-gray-600 text-center mb-2">برمجة التطبيقات والذكاء الاصطناعي.</p>
+          <button id="mobileApp" class="cursor-pointer text-blue-500 hover:underline text-sm font-semibold">عرض التفاصيل</button>
+        </div>
+        <!-- Card 4 -->
+        <div class="transition-all duration-100  hover:scale-[1.07] bg-blue-50 rounded-lg shadow p-4 flex flex-col items-center">
+          <img src="img/UIUX-designing.jpg" alt="React" class="w-12 h-12 mb-2">
+          <h3 class="font-bold text-blue-700 mb-1">UI & UX</h3>
+          <p class="text-sm text-gray-600 text-center mb-2">انشاء تصميمات باستخدام FIGMA</p>
+          <button id="ui_ux" class="cursor-pointer text-blue-500 hover:underline text-sm font-semibold">عرض التفاصيل</button>
+        </div>
+      </div>
+    </section>
+    <section class="bg-white/90 rounded-xl shadow-lg p-8 max-w-lg w-full">
+      <h2 class="text-xl md:text-2xl font-bold text-blue-700 mb-4">كورسات اللغة الإنجليزية</h2>
+      <p class="text-gray-700 mb-4">
+        طور مهاراتك اللغوية من خلال كورسات شاملة للمبتدئين والمتقدمين، تشمل المحادثة، الكتابة، الاستماع، والقواعد.
+      </p>
+      <ul class="list-disc pr-5 text-gray-600 mb-4">
+        <li>تدريبات تفاعلية واختبارات</li>
+        <li>مدرسين محترفين</li>
+        <li>شهادات معتمدة بعد الانتهاء</li>
+      </ul>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+        <!-- Card 1 -->
+        <div class="transition-all duration-100  hover:scale-[1.07] bg-blue-50 rounded-lg shadow p-4 flex flex-col items-center">
+          <img src="img/English.jpg" alt="english" class="w-12 h-12 mb- rounded-xl">
+          <h3 class="font-bold text-blue-700 mb-1 capitalize">english</h3>
+          <p class="text-sm text-gray-600 text-center mb-2">تطوير مهارات اللغه الانجليزية.</p>
+          <button id="English" class="cursor-pointer text-blue-500 hover:underline text-sm font-semibold">عرض التفاصيل</button>
+        </div>
+        <!-- Card 2 -->
+        <div class="transition-all duration-100  hover:scale-[1.07] bg-blue-50 rounded-lg shadow p-4 flex flex-col items-center">
+          <img src="img/German.png" alt="german" class="w-12 h-12 mb-2">
+          <h3 class="font-bold text-blue-700 mb-1 capitalize">German</h3>
+          <p class="text-sm text-gray-600 text-center mb-2">تطوير مهارات اللغه الالمانية.</p>
+          <button id="German" class="cursor-pointer text-blue-500 hover:underline text-sm font-semibold">عرض التفاصيل</button>
+        </div>
+        <!-- Card 3 -->
+        <div class="transition-all duration-100  hover:scale-[1.07] bg-blue-50 rounded-lg shadow p-4 flex flex-col items-center">
+          <img src="img/French.jpg" alt="french" class="w-12 h-12 mb- rounded-xl">
+          <h3 class="font-bold text-blue-700 mb-1 capitalize">french</h3>
+          <p class="text-sm text-gray-600 text-center mb-2">تطوير مهارات اللغه الاسبانية.</p>
+          <button id="French" class="cursor-pointer text-blue-500 hover:underline text-sm font-semibold">عرض التفاصيل</button>
+        </div>
+        <!-- Card 4 -->
+        <div class="transition-all duration-100  hover:scale-[1.07] bg-blue-50 rounded-lg shadow p-4 flex flex-col items-center">
+          <img src="img/Spanish.webp" alt="spanish" class="w-12 h-12 mb- rounded-xl">
+          <h3 class="font-bold text-blue-700 mb-1 capitalize">Spanish</h3>
+          <p class="text-sm text-gray-600 text-center mb-2">تطوير مهارات اللغه الفرنسية.</p>
+          <button id="Spanish" class="cursor-pointer text-blue-500 hover:underline text-sm font-semibold">عرض التفاصيل</button>
+        </div>
+      </div>
+    </section>
+  </main>
+<!--  -->
+  <section id="imgContainer" class="w-[65vw] h-[330px] mx-auto mt-8 mb-12 relative">
+    <img id="imgContent" src="img/mobile app.jpg" class="w-[100%] h-[100%] object-fill rounded-xl shadow-lg transition-all duration-100  hover:scale-[1.1]" alt="Background Image">
+  </section>
+      <div class="mt-10">
+      <!-- موجة SVG جميلة قبل الفوتر -->
+      <svg viewBox="0 0 1440 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-24 md:h-32">
+        <path fill="#e0e7ff" fill-opacity="1" d="M0,64L60,80C120,96,240,128,360,144C480,160,600,160,720,144C840,128,960,96,1080,80C1200,64,1320,64,1380,64L1440,64L1440,180L1380,180C1320,180,1200,180,1080,180C960,180,840,180,720,180C600,180,480,180,360,180C240,180,120,180,60,180L0,180Z"></path>
+        <path fill="#93c5fd" fill-opacity="0.7" d="M0,120L60,128C120,136,240,152,360,160C480,168,600,168,720,160C840,152,960,136,1080,128C1200,120,1320,120,1380,120L1440,120L1440,180L1380,180C1320,180,1200,180,1080,180C960,180,840,180,720,180C600,180,480,180,360,180C240,180,120,180,60,180L0,180Z"></path>
+        <path fill="#60a5fa" fill-opacity="0.5" d="M0,160L60,156C120,152,240,144,360,144C480,144,600,152,720,156C840,160,960,160,1080,156C1200,152,1320,144,1380,140L1440,136L1440,180L1380,180C1320,180,1200,180,1080,180C960,180,840,180,720,180C600,180,480,180,360,180C240,180,120,180,60,180L0,180Z"></path>
+      </svg>
+    </div>
+
+    <!-- Slider Section -->
+  <!-- <section x-data="{slide: 0, slides: [1,2,3]}" class="w-full max-w-3xl mx-auto mt-8 mb-12">
+    <div class="relative rounded-xl overflow-hidden shadow-lg">
+      <template x-if="slide === 0">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="برمجة" class="w-full h-64 object-cover">
+      </template>
+      <template x-if="slide === 1">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="إنجليزي" class="w-full h-64 object-cover">
+      </template>
+      <template x-if="slide === 2">
+        <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=800&q=80" alt="تعلم" class="w-full h-64 object-cover">
+      </template>
+      <button @click="slide = (slide - 1 + slides.length) % slides.length" class="absolute top-1/2 left-2 -translate-y-1/2 bg-white/80 rounded-full p-2 shadow hover:bg-blue-200 transition">
+        &#8592;
+      </button>
+      <button @click="slide = (slide + 1) % slides.length" class="absolute top-1/2 right-2 -translate-y-1/2 bg-white/80 rounded-full p-2 shadow hover:bg-blue-200 transition">
+        &#8594;
+      </button>
+    </div>
+    <div class="flex justify-center mt-2 gap-2">
+      <template x-for="(s, i) in slides">
+        <button @click="slide = i" :class="{'bg-blue-500': slide === i, 'bg-gray-300': slide !== i}" class="w-3 h-3 rounded-full"></button>
+      </template>
+    </div>
+  </section> -->
+  <footer class="text-center py-4 bg-white/80 mt-8 text-gray-600">
+    جميع الحقوق محفوظة لدى كورس أكاديمى&copy;  2025
+  </footer>
+    <script src="js/main.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script> -->
+</body>
+</html>

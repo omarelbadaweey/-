@@ -1,0 +1,5 @@
+@import "tailwindcss";
+.scrollbar {
+  /* scrollbar-width: thin; */
+  scrollbar-color: #eee rgb(0, 33, 79);
+}
